@@ -1,0 +1,330 @@
+{
+  "emulated": true,
+  "coldBrowserPerRun": true,
+  "started": "2026-12-14T22:22:10.754Z",
+  "runs": [
+    {
+      "vp": "1440x900",
+      "level": "expressive",
+      "run": 0,
+      "ended": "complete",
+      "mountMs": 1513.3,
+      "firstFrameMs": 1530.8,
+      "maxFrameMs": 3.2,
+      "gl": "n/a",
+      "longTasks": [
+        1514
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "expressive",
+      "run": 1,
+      "ended": "complete",
+      "mountMs": 1271.8,
+      "firstFrameMs": 1288.8,
+      "maxFrameMs": 3.6,
+      "gl": "n/a",
+      "longTasks": [
+        1272
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "expressive",
+      "run": 2,
+      "ended": "complete",
+      "mountMs": 1195.4,
+      "firstFrameMs": 1211.5,
+      "maxFrameMs": 2.6,
+      "gl": "n/a",
+      "longTasks": [
+        1196
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "expressive",
+      "run": 3,
+      "ended": "complete",
+      "mountMs": 1134.4,
+      "firstFrameMs": 1154.8,
+      "maxFrameMs": 3.3,
+      "gl": "n/a",
+      "longTasks": [
+        1135
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "immersive",
+      "run": 0,
+      "ended": "complete",
+      "mountMs": 1.5,
+      "firstFrameMs": 1311.9,
+      "maxFrameMs": 4.8,
+      "gl": "n/a",
+      "longTasks": [
+        1287
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "immersive",
+      "run": 1,
+      "ended": "complete",
+      "mountMs": 1.3,
+      "firstFrameMs": 1169,
+      "maxFrameMs": 4.3,
+      "gl": "n/a",
+      "longTasks": [
+        1142
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "immersive",
+      "run": 2,
+      "ended": "complete",
+      "mountMs": 0.9,
+      "firstFrameMs": 1170.8,
+      "maxFrameMs": 4.1,
+      "gl": "n/a",
+      "longTasks": [
+        1147
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "immersive",
+      "run": 3,
+      "ended": "complete",
+      "mountMs": 0.9,
+      "firstFrameMs": 1292.5,
+      "maxFrameMs": 4.8,
+      "gl": "n/a",
+      "longTasks": [
+        1274
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "expressive",
+      "run": 0,
+      "ended": "complete",
+      "mountMs": 56.5,
+      "firstFrameMs": 938,
+      "maxFrameMs": 2.5,
+      "gl": "n/a",
+      "longTasks": [
+        57
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "expressive",
+      "run": 1,
+      "ended": "complete",
+      "mountMs": 56.3,
+      "firstFrameMs": 914.7,
+      "maxFrameMs": 2.7,
+      "gl": "n/a",
+      "longTasks": [
+        56
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "expressive",
+      "run": 2,
+      "ended": "complete",
+      "mountMs": 71.3,
+      "firstFrameMs": 912.3,
+      "maxFrameMs": 2.4,
+      "gl": "n/a",
+      "longTasks": [
+        72
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "expressive",
+      "run": 3,
+      "ended": "complete",
+      "mountMs": 63.7,
+      "firstFrameMs": 940.3,
+      "maxFrameMs": 2.9,
+      "gl": "n/a",
+      "longTasks": [
+        64
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "immersive",
+      "run": 0,
+      "ended": "complete",
+      "mountMs": 0.9,
+      "firstFrameMs": 870.4,
+      "maxFrameMs": 3.8,
+      "gl": "n/a",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "immersive",
+      "run": 1,
+      "ended": "complete",
+      "mountMs": 1.1,
+      "firstFrameMs": 883.1,
+      "maxFrameMs": 5,
+      "gl": "n/a",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "immersive",
+      "run": 2,
+      "ended": "complete",
+      "mountMs": 1.2,
+      "firstFrameMs": 895.6,
+      "maxFrameMs": 4.6,
+      "gl": "n/a",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "immersive",
+      "run": 3,
+      "ended": "complete",
+      "mountMs": 1,
+      "firstFrameMs": 1107.2,
+      "maxFrameMs": 4.1,
+      "gl": "n/a",
+      "longTasks": [],
+      "errors": 0
+    }
+  ],
+  "browser": "157.0.8103.78",
+  "summary": {
+    "1440x900 expressive": {
+      "mountMs": [
+        1513.3,
+        1271.8,
+        1195.4,
+        1134.4
+      ],
+      "firstFrameMs": [
+        1530.8,
+        1288.8,
+        1211.5,
+        1154.8
+      ],
+      "medFirstFrame": 1211.5,
+      "maxFrameMs": 3.6,
+      "maxLongTask": 1514,
+      "gl": [
+        "n/a"
+      ],
+      "ended": [
+        "complete",
+        "complete",
+        "complete",
+        "complete"
+      ]
+    },
+    "1440x900 immersive": {
+      "mountMs": [
+        1.5,
+        1.3,
+        0.9,
+        0.9
+      ],
+      "firstFrameMs": [
+        1311.9,
+        1169,
+        1170.8,
+        1292.5
+      ],
+      "medFirstFrame": 1170.8,
+      "maxFrameMs": 4.8,
+      "maxLongTask": 1287,
+      "gl": [
+        "n/a"
+      ],
+      "ended": [
+        "complete",
+        "complete",
+        "complete",
+        "complete"
+      ]
+    },
+    "390x844 expressive": {
+      "mountMs": [
+        56.5,
+        56.3,
+        71.3,
+        63.7
+      ],
+      "firstFrameMs": [
+        938,
+        914.7,
+        912.3,
+        940.3
+      ],
+      "medFirstFrame": 914.7,
+      "maxFrameMs": 2.9,
+      "maxLongTask": 72,
+      "gl": [
+        "n/a"
+      ],
+      "ended": [
+        "complete",
+        "complete",
+        "complete",
+        "complete"
+      ]
+    },
+    "390x844 immersive": {
+      "mountMs": [
+        0.9,
+        1.1,
+        1.2,
+        1
+      ],
+      "firstFrameMs": [
+        870.4,
+        883.1,
+        895.6,
+        1107.2
+      ],
+      "medFirstFrame": 883.1,
+      "maxFrameMs": 5,
+      "maxLongTask": 0,
+      "gl": [
+        "n/a"
+      ],
+      "ended": [
+        "complete",
+        "complete",
+        "complete",
+        "complete"
+      ]
+    }
+  }
+}
