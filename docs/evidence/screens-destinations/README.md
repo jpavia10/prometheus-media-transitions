@@ -1,0 +1,2 @@
+# Destination key frames (Grok, 14 Dec 2026)
+Mid-transition key frames for hub PR #86 (grok/destinations-flagships, ca0c7e64). Captured by lab/transitions/test/sweep-destinations.mjs in headless Chrome + SwiftShader at emulated viewports (390x844 dsf 3, 3440x1440 dsf 1); not physical devices. Frames are native capture size; district_*.jpg and v2_*.jpg are downscaled contact sheets. Imagery is procedural canvas drawn live, except where recovered clips/plates from this repo appear. SHA-256 in SHA256SUMS.
