@@ -1,0 +1,319 @@
+{
+  "emulated": true,
+  "coldBrowserPerRun": true,
+  "started": "2026-12-14T22:25:21.342Z",
+  "runs": [
+    {
+      "vp": "1440x900",
+      "level": "expressive",
+      "run": 0,
+      "ended": "complete",
+      "mountMs": 0.6,
+      "firstFrameMs": 1145.8,
+      "maxFrameMs": 51.5,
+      "gl": "pending",
+      "longTasks": [
+        53
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "expressive",
+      "run": 1,
+      "ended": "complete",
+      "mountMs": 0.8,
+      "firstFrameMs": 1098.6,
+      "maxFrameMs": 49.3,
+      "gl": "pending",
+      "longTasks": [
+        51
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "expressive",
+      "run": 2,
+      "ended": "complete",
+      "mountMs": 0.8,
+      "firstFrameMs": 1335.6,
+      "maxFrameMs": 3.1,
+      "gl": "pending",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "expressive",
+      "run": 3,
+      "ended": "complete",
+      "mountMs": 0.9,
+      "firstFrameMs": 1134.2,
+      "maxFrameMs": 49.4,
+      "gl": "pending",
+      "longTasks": [
+        51
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "immersive",
+      "run": 0,
+      "ended": "complete",
+      "mountMs": 1.1,
+      "firstFrameMs": 1098.3,
+      "maxFrameMs": 4.4,
+      "gl": "n/a",
+      "longTasks": [
+        1072
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "immersive",
+      "run": 1,
+      "ended": "complete",
+      "mountMs": 1.3,
+      "firstFrameMs": 1292.7,
+      "maxFrameMs": 2.1,
+      "gl": "n/a",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "immersive",
+      "run": 2,
+      "ended": "complete",
+      "mountMs": 0.9,
+      "firstFrameMs": 1178.2,
+      "maxFrameMs": 4.3,
+      "gl": "n/a",
+      "longTasks": [
+        1158
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "1440x900",
+      "level": "immersive",
+      "run": 3,
+      "ended": "complete",
+      "mountMs": 1,
+      "firstFrameMs": 1225,
+      "maxFrameMs": 4.2,
+      "gl": "n/a",
+      "longTasks": [
+        1203
+      ],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "expressive",
+      "run": 0,
+      "ended": "complete",
+      "mountMs": 0.6,
+      "firstFrameMs": 829.7,
+      "maxFrameMs": 21.3,
+      "gl": "worker",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "expressive",
+      "run": 1,
+      "ended": "complete",
+      "mountMs": 0.8,
+      "firstFrameMs": 846.4,
+      "maxFrameMs": 18.6,
+      "gl": "worker",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "expressive",
+      "run": 2,
+      "ended": "complete",
+      "mountMs": 0.8,
+      "firstFrameMs": 1050.6,
+      "maxFrameMs": 22.9,
+      "gl": "pending",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "expressive",
+      "run": 3,
+      "ended": "complete",
+      "mountMs": 0.7,
+      "firstFrameMs": 826,
+      "maxFrameMs": 20.9,
+      "gl": "worker",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "immersive",
+      "run": 0,
+      "ended": "complete",
+      "mountMs": 1,
+      "firstFrameMs": 1131.1,
+      "maxFrameMs": 3.5,
+      "gl": "n/a",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "immersive",
+      "run": 1,
+      "ended": "complete",
+      "mountMs": 1,
+      "firstFrameMs": 999.7,
+      "maxFrameMs": 4.5,
+      "gl": "n/a",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "immersive",
+      "run": 2,
+      "ended": "complete",
+      "mountMs": 1,
+      "firstFrameMs": 850.5,
+      "maxFrameMs": 3.3,
+      "gl": "n/a",
+      "longTasks": [],
+      "errors": 0
+    },
+    {
+      "vp": "390x844",
+      "level": "immersive",
+      "run": 3,
+      "ended": "complete",
+      "mountMs": 1,
+      "firstFrameMs": 938.3,
+      "maxFrameMs": 5.1,
+      "gl": "n/a",
+      "longTasks": [],
+      "errors": 0
+    }
+  ],
+  "browser": "157.0.8103.78",
+  "summary": {
+    "1440x900 expressive": {
+      "mountMs": [
+        0.6,
+        0.8,
+        0.8,
+        0.9
+      ],
+      "firstFrameMs": [
+        1145.8,
+        1098.6,
+        1335.6,
+        1134.2
+      ],
+      "medFirstFrame": 1134.2,
+      "maxFrameMs": 51.5,
+      "maxLongTask": 53,
+      "gl": [
+        "pending"
+      ],
+      "ended": [
+        "complete",
+        "complete",
+        "complete",
+        "complete"
+      ]
+    },
+    "1440x900 immersive": {
+      "mountMs": [
+        1.1,
+        1.3,
+        0.9,
+        1
+      ],
+      "firstFrameMs": [
+        1098.3,
+        1292.7,
+        1178.2,
+        1225
+      ],
+      "medFirstFrame": 1178.2,
+      "maxFrameMs": 4.4,
+      "maxLongTask": 1203,
+      "gl": [
+        "n/a"
+      ],
+      "ended": [
+        "complete",
+        "complete",
+        "complete",
+        "complete"
+      ]
+    },
+    "390x844 expressive": {
+      "mountMs": [
+        0.6,
+        0.8,
+        0.8,
+        0.7
+      ],
+      "firstFrameMs": [
+        829.7,
+        846.4,
+        1050.6,
+        826
+      ],
+      "medFirstFrame": 829.7,
+      "maxFrameMs": 22.9,
+      "maxLongTask": 0,
+      "gl": [
+        "worker",
+        "pending"
+      ],
+      "ended": [
+        "complete",
+        "complete",
+        "complete",
+        "complete"
+      ]
+    },
+    "390x844 immersive": {
+      "mountMs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "firstFrameMs": [
+        1131.1,
+        999.7,
+        850.5,
+        938.3
+      ],
+      "medFirstFrame": 938.3,
+      "maxFrameMs": 5.1,
+      "maxLongTask": 0,
+      "gl": [
+        "n/a"
+      ],
+      "ended": [
+        "complete",
+        "complete",
+        "complete",
+        "complete"
+      ]
+    }
+  }
+}

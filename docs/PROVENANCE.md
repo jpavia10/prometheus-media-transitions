@@ -54,3 +54,4 @@ The Titan vault door's concentric rings carry invented glyph-like ornament produ
 - 12 Dec 2026: generated (Grok). 13 Dec: Muse made 720p review copies of four clips; Claude Duet accepted them for the pack (see pack.json source fields).
 - 14 Dec 2026: Grok recovery - audio-stripped masters, true-1080 continuity @2 derivatives superseding Muse's 1270-wide copies (kept), posters, stills published unchanged; audit in docs/.
 - 14 Dec 2026: Grok V4.1 pilot plates and clips generated and published as above.
+- 14 Dec 2026: Grok destination journeys evidence (emulated captures of procedural canvas, no generated media) in docs/evidence/screens-journeys/ with SHA256SUMS; frames native capture size, sheets downscaled.
