@@ -1,0 +1,60 @@
+{
+ "emulated": true,
+ "note": "headless Chrome + SwiftShader software GPU, emulated viewports; not physical devices",
+ "hub": "grok/destinations-foundry-glasync 06660173 (hub PR #108)",
+ "sweep": "lab/transitions/test/sweep-destinations.mjs, immersive, all 42 destinations, frame at 3000 ms",
+ "results": [
+  {
+   "viewport": "phone",
+   "size": "390x844",
+   "level": "immersive",
+   "passed": 42,
+   "total": 42,
+   "maxNavMs": 16.0,
+   "maxFrameMs": 8.1,
+   "errors": 0,
+   "jsonPassed": 42,
+   "jsonCount": 42,
+   "log": "immersive all phone pass 42/42 maxNavMs 16 maxFrameMs 8.1 errors 0"
+  },
+  {
+   "viewport": "land",
+   "size": "844x390",
+   "level": "immersive",
+   "passed": 42,
+   "total": 42,
+   "maxNavMs": 18.0,
+   "maxFrameMs": 7.5,
+   "errors": 0,
+   "jsonPassed": 42,
+   "jsonCount": 42,
+   "log": "immersive all land pass 42/42 maxNavMs 18 maxFrameMs 7.5 errors 0"
+  },
+  {
+   "viewport": "desk",
+   "size": "1440x900",
+   "level": "immersive",
+   "passed": 42,
+   "total": 42,
+   "maxNavMs": 36.0,
+   "maxFrameMs": 6.7,
+   "errors": 0,
+   "jsonPassed": 42,
+   "jsonCount": 42,
+   "log": "immersive all desk pass 42/42 maxNavMs 36 maxFrameMs 6.7 errors 0"
+  },
+  {
+   "viewport": "uw",
+   "size": "3440x1440",
+   "level": "immersive",
+   "passed": 42,
+   "total": 42,
+   "maxNavMs": 84.0,
+   "maxFrameMs": 12.8,
+   "errors": 0,
+   "jsonPassed": 42,
+   "jsonCount": 42,
+   "log": "immersive all uw pass 42/42 maxNavMs 84 maxFrameMs 12.8 errors 0"
+  }
+ ]
+}
