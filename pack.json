@@ -846,6 +846,65 @@
     }
    ],
    "poster": "transitions/titan-vault-descent-portrait-poster-last@1"
+  },
+  {
+   "id": "transitions/foundry-emerge-portrait-poster-last@1",
+   "access": "public",
+   "mime": "image/webp",
+   "license": "AI-generated with Grok's built-in generation tools (14 Dec 2026, commissioned by Joseph Pavia in Renaissance V4.1 Grok commission); usage rights follow the provider's terms at generation time; no third-party marks, artworks, coin designs or likenesses requested; generator audio removed",
+   "source": "Grok 14 Dec 2026: last frame of foundry-emerge-portrait@1 high, 2/3 size WebP q80; reduced-motion poster",
+   "variants": [
+    {
+     "quality": "standard",
+     "sha256": "31bdf244cb907b972e18cbb77fa97cd41030ffcfec536788b06d8984a6cd2084",
+     "bytes": 205880,
+     "url": "https://jpavia10.github.io/prometheus-media-transitions/a/31bdf244cb907b972e18cbb77fa97cd41030ffcfec536788b06d8984a6cd2084.webp"
+    }
+   ]
+  },
+  {
+   "id": "transitions/foundry-emerge-portrait-master@1",
+   "access": "public",
+   "mime": "video/mp4",
+   "license": "AI-generated with Grok's built-in generation tools (14 Dec 2026, commissioned by Joseph Pavia in Renaissance V4.1 Grok commission); usage rights follow the provider's terms at generation time; no third-party marks, artworks, coin designs or likenesses requested; generator audio removed",
+   "source": "Grok GenerateVideo, 14 Dec 2026, image-to-video from plate-foundry-workshop-9x16@1, 6 s, 1080p mode; generator H.264 stream copied bit-for-bit, AAC audio and cover art removed, native 1088-column frame kept. Prompt in media repo docs/PROVENANCE.md",
+   "variants": [
+    {
+     "quality": "ultra",
+     "sha256": "3cd52623ac32a79df80a9e43279101801ea4b48fb10e36ac910640cc1ab3f4bd",
+     "bytes": 21977015,
+     "url": "https://jpavia10.github.io/prometheus-media-transitions/a/3cd52623ac32a79df80a9e43279101801ea4b48fb10e36ac910640cc1ab3f4bd.mp4"
+    }
+   ],
+   "poster": "transitions/foundry-emerge-portrait-poster-last@1"
+  },
+  {
+   "id": "transitions/foundry-emerge-portrait@1",
+   "access": "public",
+   "mime": "video/mp4",
+   "license": "AI-generated with Grok's built-in generation tools (14 Dec 2026, commissioned by Joseph Pavia in Renaissance V4.1 Grok commission); usage rights follow the provider's terms at generation time; no third-party marks, artworks, coin designs or likenesses requested; generator audio removed",
+   "source": "Grok 14 Dec 2026 from transitions/foundry-emerge-portrait-master@1: 4 px padding cropped to a true 1080 frame, libx264 slow CRF 20, silent. Native 1080p-class generation; nothing upscaled",
+   "variants": [
+    {
+     "quality": "high",
+     "sha256": "7488b959de241eece196053e4d7c95a613c6021de066466f830f30fd0678baeb",
+     "bytes": 20202316,
+     "url": "https://jpavia10.github.io/prometheus-media-transitions/a/7488b959de241eece196053e4d7c95a613c6021de066466f830f30fd0678baeb.mp4"
+    },
+    {
+     "quality": "standard",
+     "sha256": "7b439462437c349e41dbc82687d84a6bd133891afd29da6a6f2918bc19a854ac",
+     "bytes": 5998091,
+     "url": "https://jpavia10.github.io/prometheus-media-transitions/a/7b439462437c349e41dbc82687d84a6bd133891afd29da6a6f2918bc19a854ac.mp4"
+    },
+    {
+     "quality": "low",
+     "sha256": "c4eb00e85592057aed1afde6799f16d0ff069a60eb7d21ef1128e13d6e9fd44f",
+     "bytes": 972345,
+     "url": "https://jpavia10.github.io/prometheus-media-transitions/a/c4eb00e85592057aed1afde6799f16d0ff069a60eb7d21ef1128e13d6e9fd44f.mp4"
+    }
+   ],
+   "poster": "transitions/foundry-emerge-portrait-poster-last@1"
   }
  ]
 }
